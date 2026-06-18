@@ -1,0 +1,767 @@
+{
+    "projectName": "Al Shera Tower",
+    "location": "dubai",
+    "lat": 25.0742823,
+    "lon": 55.1885387,
+    "amenities": [
+        {
+            "name": "PizzaExpress",
+            "type": "restaurant",
+            "distance": 0.93
+        },
+        {
+            "name": "Drs. Nicolas & Asp Dental Centers – Springs Souk",
+            "type": "dentist",
+            "distance": 0.93
+        },
+        {
+            "name": "Monoprix Maison, The Springs Souk",
+            "type": "general",
+            "distance": 0.94
+        },
+        {
+            "name": "اينوك",
+            "type": "fuel",
+            "distance": 0.94
+        },
+        {
+            "name": "Starbucks",
+            "type": "cafe",
+            "distance": 0.95
+        },
+        {
+            "name": "Daiso Japan",
+            "type": "houseware",
+            "distance": 0.96
+        },
+        {
+            "name": "Le Pain Quotidien",
+            "type": "cafe",
+            "distance": 0.96
+        },
+        {
+            "name": "Parfois",
+            "type": "clothes",
+            "distance": 0.96
+        },
+        {
+            "name": "Harley's",
+            "type": "hairdresser",
+            "distance": 0.97
+        },
+        {
+            "name": "The Coffee Club - Springs Souk",
+            "type": "cafe",
+            "distance": 0.97
+        },
+        {
+            "name": "Boots",
+            "type": "pharmacy",
+            "distance": 0.98
+        },
+        {
+            "name": "ماكدونالدز",
+            "type": "fast_food",
+            "distance": 1.01
+        },
+        {
+            "name": "Lime Tree Café",
+            "type": "restaurant",
+            "distance": 1.02
+        },
+        {
+            "name": "The Springs Souk",
+            "type": "mall",
+            "distance": 1.05
+        },
+        {
+            "name": "Dubai International Academy",
+            "type": "school",
+            "distance": 1.07
+        },
+        {
+            "name": "Carrefour Market",
+            "type": "supermarket",
+            "distance": 1.13
+        },
+        {
+            "name": "Pet World - The Springs Souk",
+            "type": "pet",
+            "distance": 1.15
+        },
+        {
+            "name": "Union Coop",
+            "type": "supermarket",
+            "distance": 1.58
+        },
+        {
+            "name": "375C",
+            "type": "parking",
+            "distance": 1.58
+        },
+        {
+            "name": "Professional Communication Corperation",
+            "type": "telecommunication",
+            "distance": 1.59
+        },
+        {
+            "name": "Gate Warehouse Price",
+            "type": "department_store",
+            "distance": 1.62
+        },
+        {
+            "name": "Medicina Pharmacy",
+            "type": "pharmacy",
+            "distance": 1.63
+        },
+        {
+            "name": "Unwind Speciality Boardgame Cafe",
+            "type": "cafe",
+            "distance": 1.65
+        },
+        {
+            "name": "Sparke Oasis Laundry",
+            "type": "laundry",
+            "distance": 1.8
+        },
+        {
+            "name": "Al Barshaa Bird Grocery",
+            "type": "convenience",
+            "distance": 1.8
+        },
+        {
+            "name": "Al Barsha Fire Station",
+            "type": "fire_station",
+            "distance": 1.8
+        },
+        {
+            "name": "Max Time Smoking Requisites",
+            "type": "tobacco",
+            "distance": 1.81
+        },
+        {
+            "name": "The Urban Chap Gents Salon",
+            "type": "hairdresser",
+            "distance": 1.82
+        },
+        {
+            "name": "Green City Real Estate",
+            "type": "estate_agent",
+            "distance": 1.83
+        },
+        {
+            "name": "Pinza",
+            "type": "restaurant",
+            "distance": 1.87
+        },
+        {
+            "name": "Al Rostamani International Exchange",
+            "type": "bureau_de_change",
+            "distance": 1.98
+        },
+        {
+            "name": "Choithram",
+            "type": "supermarket",
+            "distance": 2.01
+        },
+        {
+            "name": "Health First",
+            "type": "pharmacy",
+            "distance": 2.02
+        },
+        {
+            "name": "The Barber Shop",
+            "type": "hairdresser",
+            "distance": 2.02
+        },
+        {
+            "name": "Innofab",
+            "type": "laundry",
+            "distance": 2.03
+        },
+        {
+            "name": "ENOC",
+            "type": "fuel",
+            "distance": 2.03
+        },
+        {
+            "name": "Automatic and Manual car wash",
+            "type": "car_wash",
+            "distance": 2.04
+        },
+        {
+            "name": "Zainal Mustaqi",
+            "type": "supermarket",
+            "distance": 2.04
+        },
+        {
+            "name": "اينوك",
+            "type": "fuel",
+            "distance": 2.04
+        },
+        {
+            "name": "McDonald's",
+            "type": "fast_food",
+            "distance": 2.05
+        },
+        {
+            "name": "Auto pro",
+            "type": "car_repair",
+            "distance": 2.05
+        },
+        {
+            "name": "Sweetheart Kitchen",
+            "type": "restaurant",
+            "distance": 2.05
+        },
+        {
+            "name": "Life",
+            "type": "pharmacy",
+            "distance": 2.05
+        },
+        {
+            "name": "زووم",
+            "type": "convenience",
+            "distance": 2.06
+        },
+        {
+            "name": "Enoc",
+            "type": "fuel",
+            "distance": 2.06
+        },
+        {
+            "name": "Bakemart",
+            "type": "bakery",
+            "distance": 2.08
+        },
+        {
+            "name": "Asswaq",
+            "type": "supermarket",
+            "distance": 2.1
+        },
+        {
+            "name": "Socialicious Cafe",
+            "type": "restaurant",
+            "distance": 2.11
+        },
+        {
+            "name": "Socialicious Cafe",
+            "type": "restaurant",
+            "distance": 2.11
+        },
+        {
+            "name": "Regent International School",
+            "type": "school",
+            "distance": 2.14
+        },
+        {
+            "name": "24 hour Pharmacy",
+            "type": "pharmacy",
+            "distance": 2.15
+        },
+        {
+            "name": "Reform Social & Grill Dubai",
+            "type": "restaurant",
+            "distance": 2.16
+        },
+        {
+            "name": "Venus Construction",
+            "type": "yes",
+            "distance": 2.16
+        },
+        {
+            "name": "Barbar Hessa",
+            "type": "restaurant",
+            "distance": 2.18
+        },
+        {
+            "name": "Choitrams",
+            "type": "supermarket",
+            "distance": 2.2
+        },
+        {
+            "name": "Jabal Al Rahma Cafeteria",
+            "type": "cafe",
+            "distance": 2.23
+        },
+        {
+            "name": "Al Sayah Gents Saloon",
+            "type": "hairdresser",
+            "distance": 2.24
+        },
+        {
+            "name": "Noor Al Ransia Grocery",
+            "type": "yes",
+            "distance": 2.24
+        },
+        {
+            "name": "Nuvo Building Contracting",
+            "type": "yes",
+            "distance": 2.25
+        },
+        {
+            "name": "Greens Mini Mart",
+            "type": "supermarket",
+            "distance": 2.26
+        },
+        {
+            "name": "Shorama",
+            "type": "cafe",
+            "distance": 2.26
+        },
+        {
+            "name": "Allo Beirut",
+            "type": "restaurant",
+            "distance": 2.27
+        },
+        {
+            "name": "Al Salam School for Elementary and Secondary Education",
+            "type": "school",
+            "distance": 2.29
+        },
+        {
+            "name": "Atlantis the Palm staff accommodation",
+            "type": "community_centre",
+            "distance": 2.3
+        },
+        {
+            "name": "Qalat Baalbak",
+            "type": "restaurant",
+            "distance": 2.3
+        },
+        {
+            "name": "Blue Mart",
+            "type": "yes",
+            "distance": 2.31
+        },
+        {
+            "name": "Startum",
+            "type": "yes",
+            "distance": 2.32
+        },
+        {
+            "name": "P",
+            "type": "parking",
+            "distance": 2.32
+        },
+        {
+            "name": "Mini market",
+            "type": "convenience",
+            "distance": 2.32
+        },
+        {
+            "name": "P",
+            "type": "parking",
+            "distance": 2.33
+        },
+        {
+            "name": "Al Magara",
+            "type": "hairdresser",
+            "distance": 2.33
+        },
+        {
+            "name": "Jyothis",
+            "type": "supermarket",
+            "distance": 2.35
+        },
+        {
+            "name": "Jebel Ali Horse Racecourse 2",
+            "type": "platform",
+            "distance": 2.35
+        },
+        {
+            "name": "Gents Salon",
+            "type": "hairdresser",
+            "distance": 2.37
+        },
+        {
+            "name": "Beauty Saloon",
+            "type": "beauty",
+            "distance": 2.37
+        },
+        {
+            "name": "AlL Day",
+            "type": "supermarket",
+            "distance": 2.38
+        },
+        {
+            "name": "Jumeirah Better Life",
+            "type": "pharmacy",
+            "distance": 2.39
+        },
+        {
+            "name": "Jebel Ali Horse Racecourse 1",
+            "type": "platform",
+            "distance": 2.39
+        },
+        {
+            "name": "Jumeriah Clinic",
+            "type": "pharmacy",
+            "distance": 2.4
+        },
+        {
+            "name": "Helal Al Barsha Mini Mart",
+            "type": "supermarket",
+            "distance": 2.41
+        },
+        {
+            "name": "Coldwell Banker",
+            "type": "company",
+            "distance": 2.43
+        },
+        {
+            "name": "Infinity Contracting",
+            "type": "construction_company",
+            "distance": 2.45
+        },
+        {
+            "name": "Prime Towers Supermarket",
+            "type": "convenience",
+            "distance": 2.46
+        },
+        {
+            "name": "Gazalle",
+            "type": "bicycle",
+            "distance": 2.46
+        },
+        {
+            "name": "Square Cut gents salon",
+            "type": "hairdresser",
+            "distance": 2.48
+        },
+        {
+            "name": "Top Care",
+            "type": "pharmacy",
+            "distance": 2.51
+        },
+        {
+            "name": "Visitor parking",
+            "type": "parking",
+            "distance": 2.51
+        },
+        {
+            "name": "Express Speed Way",
+            "type": "convenience",
+            "distance": 2.52
+        },
+        {
+            "name": "Baladi Butchery",
+            "type": "butcher",
+            "distance": 2.52
+        },
+        {
+            "name": "UCCI Sushi",
+            "type": "restaurant",
+            "distance": 2.53
+        },
+        {
+            "name": "Fuchsia",
+            "type": "restaurant",
+            "distance": 2.53
+        },
+        {
+            "name": "SNIP For Her",
+            "type": "hairdresser",
+            "distance": 2.53
+        },
+        {
+            "name": "Copper Kettle",
+            "type": "restaurant",
+            "distance": 2.54
+        },
+        {
+            "name": "خبز وزيتون",
+            "type": "restaurant",
+            "distance": 2.55
+        },
+        {
+            "name": "Mi Casa",
+            "type": "restaurant",
+            "distance": 2.55
+        },
+        {
+            "name": "Alwan Al Rabee",
+            "type": "laundry",
+            "distance": 2.55
+        },
+        {
+            "name": "Dejan Nikolin",
+            "type": "electronics",
+            "distance": 2.56
+        },
+        {
+            "name": "Good Day Market",
+            "type": "convenience",
+            "distance": 2.56
+        },
+        {
+            "name": "La Noisette",
+            "type": "cafe",
+            "distance": 2.56
+        },
+        {
+            "name": "Broz & Family",
+            "type": "hairdresser",
+            "distance": 2.58
+        },
+        {
+            "name": "Medon Pharmacy",
+            "type": "pharmacy",
+            "distance": 2.58
+        },
+        {
+            "name": "Taqado Mexican Kitchen",
+            "type": "restaurant",
+            "distance": 2.59
+        },
+        {
+            "name": "Taqado",
+            "type": "restaurant",
+            "distance": 2.59
+        },
+        {
+            "name": "Star Mart Supermarket",
+            "type": "supermarket",
+            "distance": 2.59
+        },
+        {
+            "name": "المستشفى السعودي الألماني",
+            "type": "hospital",
+            "distance": 2.59
+        },
+        {
+            "name": "Carrefour Market",
+            "type": "supermarket",
+            "distance": 2.6
+        },
+        {
+            "name": "صيدلية إبن سينا",
+            "type": "pharmacy",
+            "distance": 2.6
+        },
+        {
+            "name": "Vue Beef Noodles",
+            "type": "restaurant",
+            "distance": 2.6
+        },
+        {
+            "name": "Al Barsha Police Station",
+            "type": "police",
+            "distance": 2.6
+        },
+        {
+            "name": "Speed Way Supermarket",
+            "type": "convenience",
+            "distance": 2.61
+        },
+        {
+            "name": "Nar",
+            "type": "restaurant",
+            "distance": 2.61
+        },
+        {
+            "name": "Al Barsha Police Station",
+            "type": "police",
+            "distance": 2.61
+        },
+        {
+            "name": "Prax's",
+            "type": "restaurant",
+            "distance": 2.62
+        },
+        {
+            "name": "Hind",
+            "type": "yes",
+            "distance": 2.63
+        },
+        {
+            "name": "Al Wasl Grocery",
+            "type": "yes",
+            "distance": 2.63
+        },
+        {
+            "name": "Spot Free",
+            "type": "laundry",
+            "distance": 2.63
+        },
+        {
+            "name": "DESCO Copy & Print Center",
+            "type": "copyshop",
+            "distance": 2.63
+        },
+        {
+            "name": "Pop City",
+            "type": "ice_cream",
+            "distance": 2.63
+        },
+        {
+            "name": "Costa",
+            "type": "cafe",
+            "distance": 2.63
+        },
+        {
+            "name": "alab.toys",
+            "type": "toys",
+            "distance": 2.63
+        },
+        {
+            "name": "Green Plus Supermarket",
+            "type": "convenience",
+            "distance": 2.64
+        },
+        {
+            "name": "Al Barsha Heights, Minc Apartments 2",
+            "type": "platform",
+            "distance": 2.64
+        },
+        {
+            "name": "Starbucks",
+            "type": "cafe",
+            "distance": 2.64
+        },
+        {
+            "name": "Dog spot",
+            "type": "pet",
+            "distance": 2.64
+        },
+        {
+            "name": "BLS International Spain Visa Application Center",
+            "type": "company",
+            "distance": 2.64
+        },
+        {
+            "name": "Let's Vape Electronic Cigarettes & Accessories",
+            "type": "e-cigarette",
+            "distance": 2.65
+        },
+        {
+            "name": "Caribou",
+            "type": "cafe",
+            "distance": 2.66
+        },
+        {
+            "name": "Al Barsha Heights, Minc Apartments 1",
+            "type": "platform",
+            "distance": 2.66
+        },
+        {
+            "name": "Luxury Homevy Vacation Homes Rental LLC",
+            "type": "property_management",
+            "distance": 2.66
+        },
+        {
+            "name": "Doma Cafe",
+            "type": "restaurant",
+            "distance": 2.66
+        },
+        {
+            "name": "مركز غسيل الكلى - البرشاء",
+            "type": "clinic",
+            "distance": 2.67
+        },
+        {
+            "name": "La Gaufrette",
+            "type": "cafe",
+            "distance": 2.67
+        },
+        {
+            "name": "Al Barsha Heights, Ramee Guestline Hotel 2",
+            "type": "platform",
+            "distance": 2.69
+        },
+        {
+            "name": "Al Barsha Heights, Ramee Guestline Hotel 1",
+            "type": "platform",
+            "distance": 2.7
+        },
+        {
+            "name": "Dial a Nail",
+            "type": "beauty",
+            "distance": 2.7
+        },
+        {
+            "name": "Lila Cafe",
+            "type": "restaurant",
+            "distance": 2.71
+        },
+        {
+            "name": "Men's haircut",
+            "type": "hairdresser",
+            "distance": 2.71
+        },
+        {
+            "name": "Emirated NBD",
+            "type": "atm",
+            "distance": 2.71
+        },
+        {
+            "name": "JSS International School",
+            "type": "school",
+            "distance": 2.72
+        },
+        {
+            "name": "The Greens Fountain",
+            "type": "fountain",
+            "distance": 2.73
+        },
+        {
+            "name": "Hi Lite Supermarket",
+            "type": "convenience",
+            "distance": 2.74
+        },
+        {
+            "name": "Chubby Cheeks Nursery",
+            "type": "childcare",
+            "distance": 2.74
+        },
+        {
+            "name": "Mr. Toad's Pub and Kitchen",
+            "type": "restaurant",
+            "distance": 2.74
+        },
+        {
+            "name": "Panjshir Gems General Trading LLC",
+            "type": "company",
+            "distance": 2.75
+        },
+        {
+            "name": "أل مغفرة مسجد",
+            "type": "place_of_worship",
+            "distance": 2.75
+        },
+        {
+            "name": "Al Barsha Heights, Mashael Building 2",
+            "type": "platform",
+            "distance": 2.75
+        },
+        {
+            "name": "Empire Sarmad General Trading",
+            "type": "florist",
+            "distance": 2.75
+        },
+        {
+            "name": "Upkeep Cleaning Services",
+            "type": "company",
+            "distance": 2.75
+        },
+        {
+            "name": "Costa",
+            "type": "cafe",
+            "distance": 2.75
+        },
+        {
+            "name": "Casserole",
+            "type": "restaurant",
+            "distance": 2.76
+        }
+    ],
+    "enrichedData": {
+        "employment_hubs": "Al Shera Tower is strategically located near major employment centers in Dubai, particularly Dubai Internet City and Dubai Media City, which are home to numerous multinational companies and offer a plethora of job opportunities. [Bayut](https://www.bayut.com/).",
+        "road_connectivity": "The tower benefits from robust road connectivity via Sheikh Zayed Road, a major highway that runs through the city and connects to other key areas in Dubai. [RTA Dubai](https://www.rta.ae).",
+        "amenities": "Residents of Al Shera Tower can access a variety of amenities including the DMCC Metro Station, which is approximately 600 meters away. Additionally, there are several schools, hospitals, and shopping malls nearby, such as Emirates International School and Dubai Marina Mall. [Dubai Metro](https://www.dubaimetro.eu/stations/jlt-dmcc-metro-station), [Hospitals](https://www.dha.gov.ae), [Malls](https://www.dubaimarina.walk/).",
+        "economic_growth": "Dubai has been experiencing significant economic growth, driven by sectors like tourism, real estate, and finance, contributing to a vibrant job market. The presence of free zones such as Jebel Ali and Dubai Free Zone also fuel economic activity. [Gulf News](https://gulfnews.com/business).",
+        "demand_supply": "The real estate market in Dubai, including areas near Al Shera Tower, shows a high demand for residential properties due to the influx of job seekers. Supply is catching up with several new residential projects underway. [Property Finder](https://www.propertyfinder.ae/en).",
+        "upcoming_infrastructure": "There are several ongoing infrastructure projects in Dubai set to boost connectivity and livability, including expansions of the metro network and road enhancements. Future projects will likely enhance the appeal of residential towers like Al Shera. [Dubai Urban Development](https://www.dubaidevelopments.ae).",
+        "ongoing_projects": "Several new residential developments are under construction in the vicinity of Al Shera Tower, as part of the effort to meet growing demand for high-quality housing in the area. Notable projects include luxury apartment complexes and mixed-use developments. [Construction Week Online](https://www.constructionweekonline.com/news)."
+    }
+}

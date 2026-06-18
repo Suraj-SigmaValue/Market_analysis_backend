@@ -1,0 +1,767 @@
+{
+    "projectName": "adiamville",
+    "location": "punawale, pune",
+    "lat": 18.6382904,
+    "lon": 73.7461948,
+    "amenities": [
+        {
+            "name": "PCMC-Punawle Dispensary",
+            "type": "clinic",
+            "distance": 0.17
+        },
+        {
+            "name": "Mahadyan Library",
+            "type": "library",
+            "distance": 0.17
+        },
+        {
+            "name": "Hotel Shivraj",
+            "type": "place_of_worship",
+            "distance": 0.39
+        },
+        {
+            "name": "Blue Water",
+            "type": "restaurant",
+            "distance": 0.57
+        },
+        {
+            "name": "Sapphire",
+            "type": "events_venue",
+            "distance": 0.61
+        },
+        {
+            "name": "Gokul Hotel",
+            "type": "restaurant",
+            "distance": 0.73
+        },
+        {
+            "name": "Force Motors",
+            "type": "car",
+            "distance": 0.79
+        },
+        {
+            "name": "Zudio",
+            "type": "clothes",
+            "distance": 0.84
+        },
+        {
+            "name": "Pizza Hut",
+            "type": "fast_food",
+            "distance": 0.84
+        },
+        {
+            "name": "Dominos Pizza",
+            "type": "fast_food",
+            "distance": 0.84
+        },
+        {
+            "name": "Bharat Petroleum",
+            "type": "fuel",
+            "distance": 0.84
+        },
+        {
+            "name": "CNG",
+            "type": "fuel",
+            "distance": 0.91
+        },
+        {
+            "name": "Lucky Hotel And Restaurant",
+            "type": "restaurant",
+            "distance": 0.92
+        },
+        {
+            "name": "Top 87",
+            "type": "bar",
+            "distance": 0.96
+        },
+        {
+            "name": "Mayur Misal",
+            "type": "restaurant",
+            "distance": 0.99
+        },
+        {
+            "name": "24 Bliss Mother and child care",
+            "type": "clinic",
+            "distance": 1.01
+        },
+        {
+            "name": "Wellness Medical Store",
+            "type": "medical_supply",
+            "distance": 1.01
+        },
+        {
+            "name": "BhavaniSupermarket",
+            "type": "convenience",
+            "distance": 1.03
+        },
+        {
+            "name": "Freshpress Cafe",
+            "type": "cafe",
+            "distance": 1.03
+        },
+        {
+            "name": "CNG Pump",
+            "type": "fuel",
+            "distance": 1.04
+        },
+        {
+            "name": "Aesthecity Clinic",
+            "type": "clinic",
+            "distance": 1.04
+        },
+        {
+            "name": "Ojas Multispeciality Hospital",
+            "type": "hospital",
+            "distance": 1.05
+        },
+        {
+            "name": "Police Station Ravet",
+            "type": "police",
+            "distance": 1.05
+        },
+        {
+            "name": "Delight Dhaba and Cafe",
+            "type": "restaurant",
+            "distance": 1.06
+        },
+        {
+            "name": "Nisarg Misal",
+            "type": "restaurant",
+            "distance": 1.07
+        },
+        {
+            "name": "Chandan Medical",
+            "type": "medical_supply",
+            "distance": 1.09
+        },
+        {
+            "name": "Rajashree Market",
+            "type": "supermarket",
+            "distance": 1.1
+        },
+        {
+            "name": "Easy Choice",
+            "type": "stationery",
+            "distance": 1.11
+        },
+        {
+            "name": "Balaji Pure Veg",
+            "type": "restaurant",
+            "distance": 1.13
+        },
+        {
+            "name": "Meridian",
+            "type": "ice_cream",
+            "distance": 1.13
+        },
+        {
+            "name": "Prathamesh Wines",
+            "type": "alcohol",
+            "distance": 1.14
+        },
+        {
+            "name": "Generic Aadhar",
+            "type": "pharmacy",
+            "distance": 1.15
+        },
+        {
+            "name": "Elthor",
+            "type": "electrical",
+            "distance": 1.15
+        },
+        {
+            "name": "Warrior’s  Cafe",
+            "type": "restaurant",
+            "distance": 1.15
+        },
+        {
+            "name": "Gandhari",
+            "type": "restaurant",
+            "distance": 1.15
+        },
+        {
+            "name": "Khatri Bandhu",
+            "type": "ice_cream",
+            "distance": 1.15
+        },
+        {
+            "name": "Narsimha Temple",
+            "type": "place_of_worship",
+            "distance": 1.17
+        },
+        {
+            "name": "Narsimha Temple",
+            "type": "place_of_worship",
+            "distance": 1.17
+        },
+        {
+            "name": "HP",
+            "type": "fuel",
+            "distance": 1.18
+        },
+        {
+            "name": "Flora Chemist",
+            "type": "pharmacy",
+            "distance": 1.19
+        },
+        {
+            "name": "Axis Bank",
+            "type": "bank",
+            "distance": 1.19
+        },
+        {
+            "name": "Coco Resort & Banquets",
+            "type": "events_venue",
+            "distance": 1.19
+        },
+        {
+            "name": "Wellness Forever",
+            "type": "pharmacy",
+            "distance": 1.22
+        },
+        {
+            "name": "Cakestory Desserts Cake Shop Cafe & Ice Cream Parlour",
+            "type": "restaurant",
+            "distance": 1.28
+        },
+        {
+            "name": "Chicago Delights Pizza & Grillz Cafe Punawale",
+            "type": "cafe",
+            "distance": 1.28
+        },
+        {
+            "name": "Isuzu",
+            "type": "car",
+            "distance": 1.3
+        },
+        {
+            "name": "Flora Hospital",
+            "type": "hospital",
+            "distance": 1.31
+        },
+        {
+            "name": "Smart Care Medical Store",
+            "type": "medical_supply",
+            "distance": 1.33
+        },
+        {
+            "name": "S. B Patil College",
+            "type": "university",
+            "distance": 1.37
+        },
+        {
+            "name": "ICICI Bank",
+            "type": "bank",
+            "distance": 1.38
+        },
+        {
+            "name": "PCMC-Walhekarwadi Dispensary",
+            "type": "clinic",
+            "distance": 1.39
+        },
+        {
+            "name": "Sharma Pav Bhaji",
+            "type": "restaurant",
+            "distance": 1.4
+        },
+        {
+            "name": "Bharat Petroleum",
+            "type": "fuel",
+            "distance": 1.43
+        },
+        {
+            "name": "DMart",
+            "type": "supermarket",
+            "distance": 1.44
+        },
+        {
+            "name": "Pimpri Chinchwad College of Engineering and Research",
+            "type": "college",
+            "distance": 1.46
+        },
+        {
+            "name": "Global hospital and research center",
+            "type": "hospital",
+            "distance": 1.47
+        },
+        {
+            "name": "DY Patil College of Engineering,Akurdi",
+            "type": "college",
+            "distance": 1.47
+        },
+        {
+            "name": "DYP COE",
+            "type": "college",
+            "distance": 1.47
+        },
+        {
+            "name": "Global Hospital and Research Center",
+            "type": "hospital",
+            "distance": 1.47
+        },
+        {
+            "name": "Toyota",
+            "type": "car",
+            "distance": 1.48
+        },
+        {
+            "name": "Dr. D. Y. Patil ACS Junior College",
+            "type": "college",
+            "distance": 1.48
+        },
+        {
+            "name": "Dr. D. Y. Patil ACS Junior College",
+            "type": "college",
+            "distance": 1.49
+        },
+        {
+            "name": "Subway",
+            "type": "fast_food",
+            "distance": 1.53
+        },
+        {
+            "name": "D.Y Patil Polytechnic, Akurdi, Pune",
+            "type": "college",
+            "distance": 1.54
+        },
+        {
+            "name": "Punawale Specialty Clinic",
+            "type": "hospital",
+            "distance": 1.54
+        },
+        {
+            "name": "D.Y Patil Polytechnic, Akurdi, Pune",
+            "type": "college",
+            "distance": 1.54
+        },
+        {
+            "name": "CareX Dental Clinic | Punawale's Multi-Speciality Dental Solution",
+            "type": "dentist",
+            "distance": 1.55
+        },
+        {
+            "name": "Urban Gateway",
+            "type": "restaurant",
+            "distance": 1.6
+        },
+        {
+            "name": "DYPCOE WORKSHOP",
+            "type": "college",
+            "distance": 1.6
+        },
+        {
+            "name": "Reliance Smart Superstore",
+            "type": "department_store",
+            "distance": 1.65
+        },
+        {
+            "name": "Dr. D Y Patil College Of Pharmacy, Akurdi",
+            "type": "college",
+            "distance": 1.65
+        },
+        {
+            "name": "D. Y. Patil Educational Complex",
+            "type": "college",
+            "distance": 1.65
+        },
+        {
+            "name": "Suzuki",
+            "type": "car",
+            "distance": 1.65
+        },
+        {
+            "name": "TATA",
+            "type": "car",
+            "distance": 1.65
+        },
+        {
+            "name": "DY Patil Sports Ground",
+            "type": "university",
+            "distance": 1.67
+        },
+        {
+            "name": "Dy Patil Ground",
+            "type": "college",
+            "distance": 1.67
+        },
+        {
+            "name": "Tata",
+            "type": "car",
+            "distance": 1.67
+        },
+        {
+            "name": "D. Y. Patil International University",
+            "type": "college",
+            "distance": 1.69
+        },
+        {
+            "name": "Aashapura Super Shoppee",
+            "type": "supermarket",
+            "distance": 1.72
+        },
+        {
+            "name": "Bharat Benz",
+            "type": "car",
+            "distance": 1.72
+        },
+        {
+            "name": "D. Y. Patil Dnyanshanti School",
+            "type": "school",
+            "distance": 1.74
+        },
+        {
+            "name": "Siddhashila Eela",
+            "type": "doctors",
+            "distance": 1.75
+        },
+        {
+            "name": "D. Y. PATIL INSTITUTE OF MASTER OF COMPUTER APPLICATIONS",
+            "type": "college",
+            "distance": 1.76
+        },
+        {
+            "name": "Dr. D. Y. Patil College of Architecture",
+            "type": "college",
+            "distance": 1.8
+        },
+        {
+            "name": "Dr D Y Patil College of Agricultural Business Management",
+            "type": "college",
+            "distance": 1.83
+        },
+        {
+            "name": "Vidya's Book Cafe",
+            "type": "cafe",
+            "distance": 1.9
+        },
+        {
+            "name": "S.B.Patil Public School",
+            "type": "school",
+            "distance": 1.92
+        },
+        {
+            "name": "Hotel Omkar Dining Hall",
+            "type": "restaurant",
+            "distance": 1.94
+        },
+        {
+            "name": "medical",
+            "type": "pharmacy",
+            "distance": 1.96
+        },
+        {
+            "name": "Iskon Temple",
+            "type": "place_of_worship",
+            "distance": 1.97
+        },
+        {
+            "name": "Hindustan Petroleum",
+            "type": "fuel",
+            "distance": 1.98
+        },
+        {
+            "name": "RSCOE MBA",
+            "type": "educational_institution",
+            "distance": 2.02
+        },
+        {
+            "name": "Ahire Garden",
+            "type": "events_venue",
+            "distance": 2.02
+        },
+        {
+            "name": "Sofcon Systems Pvt Ltd",
+            "type": "yes",
+            "distance": 2.03
+        },
+        {
+            "name": "PCMC Eco Jogging track",
+            "type": "garden_centre",
+            "distance": 2.09
+        },
+        {
+            "name": "Rangabhumi Hall",
+            "type": "community_centre",
+            "distance": 2.1
+        },
+        {
+            "name": "Punjanb Rasoi Bar and restaurant",
+            "type": "bar",
+            "distance": 2.1
+        },
+        {
+            "name": "Canteen",
+            "type": "food_court",
+            "distance": 2.12
+        },
+        {
+            "name": "PCMC Eco Jogging track",
+            "type": "garden_centre",
+            "distance": 2.15
+        },
+        {
+            "name": "Rainbow Children’s Clinic & Vaccination Centre",
+            "type": "doctors",
+            "distance": 2.16
+        },
+        {
+            "name": "Hotel Sentosa Bar and Restaurant",
+            "type": "bar",
+            "distance": 2.16
+        },
+        {
+            "name": "Mumbai–Pune Railway",
+            "type": "rail",
+            "distance": 2.17
+        },
+        {
+            "name": "Mumbai–Pune Railway",
+            "type": "rail",
+            "distance": 2.17
+        },
+        {
+            "name": "Diva The Beauty Port",
+            "type": "hairdresser",
+            "distance": 2.19
+        },
+        {
+            "name": "18 Latitude Business Complex",
+            "type": "mall",
+            "distance": 2.19
+        },
+        {
+            "name": "GMK banquet Hall",
+            "type": "events_venue",
+            "distance": 2.2
+        },
+        {
+            "name": "Marriage Lawn",
+            "type": "events_venue",
+            "distance": 2.22
+        },
+        {
+            "name": "Government School",
+            "type": "fixme",
+            "distance": 2.23
+        },
+        {
+            "name": "Akurdi",
+            "type": "stop",
+            "distance": 2.24
+        },
+        {
+            "name": "Akurdi",
+            "type": "stop",
+            "distance": 2.24
+        },
+        {
+            "name": "Out of Hell",
+            "type": "restaurant",
+            "distance": 2.25
+        },
+        {
+            "name": "Akurdi Railway Station",
+            "type": "station",
+            "distance": 2.26
+        },
+        {
+            "name": "Akurdi",
+            "type": "station",
+            "distance": 2.27
+        },
+        {
+            "name": "Pimpri Chinchwad College Of Engineering",
+            "type": "college",
+            "distance": 2.27
+        },
+        {
+            "name": "JSPM Institute",
+            "type": "college",
+            "distance": 2.28
+        },
+        {
+            "name": "Reddy's Dental Clinic",
+            "type": "dentist",
+            "distance": 2.3
+        },
+        {
+            "name": "Lenskart",
+            "type": "optician",
+            "distance": 2.3
+        },
+        {
+            "name": "New Poona Bakery",
+            "type": "bakery",
+            "distance": 2.32
+        },
+        {
+            "name": "Dental World Clinic Punawale",
+            "type": "dentist",
+            "distance": 2.32
+        },
+        {
+            "name": "Bharat Petroleum",
+            "type": "fuel",
+            "distance": 2.32
+        },
+        {
+            "name": "Om medical",
+            "type": "medical_supply",
+            "distance": 2.32
+        },
+        {
+            "name": "Chinchwade Farm",
+            "type": "platform",
+            "distance": 2.33
+        },
+        {
+            "name": "Pimpri Chinchwad College of Engineering",
+            "type": "college",
+            "distance": 2.33
+        },
+        {
+            "name": "Coffee Street",
+            "type": "cafe",
+            "distance": 2.34
+        },
+        {
+            "name": "Akurdi Railway Station",
+            "type": "platform",
+            "distance": 2.34
+        },
+        {
+            "name": "Akurdi Railway Station",
+            "type": "platform",
+            "distance": 2.34
+        },
+        {
+            "name": "Lucky Hi Tech",
+            "type": "car_repair",
+            "distance": 2.34
+        },
+        {
+            "name": "Cafe Destination",
+            "type": "cafe",
+            "distance": 2.35
+        },
+        {
+            "name": "VRL Logistics Akurdi",
+            "type": "bus_station",
+            "distance": 2.35
+        },
+        {
+            "name": "Shwarma King",
+            "type": "fast_food",
+            "distance": 2.36
+        },
+        {
+            "name": "State Bank of India",
+            "type": "atm",
+            "distance": 2.39
+        },
+        {
+            "name": "Neo wood ambassador",
+            "type": "restaurant",
+            "distance": 2.39
+        },
+        {
+            "name": "Kashi Pure Veg Restaurant",
+            "type": "restaurant",
+            "distance": 2.39
+        },
+        {
+            "name": "Burger Villa",
+            "type": "restaurant",
+            "distance": 2.41
+        },
+        {
+            "name": "Amul Ice Cream Parlour",
+            "type": "ice_cream",
+            "distance": 2.42
+        },
+        {
+            "name": "Ganesh Mandir",
+            "type": "place_of_worship",
+            "distance": 2.43
+        },
+        {
+            "name": "Burger King",
+            "type": "fast_food",
+            "distance": 2.44
+        },
+        {
+            "name": "Indian Overseas Bank",
+            "type": "bank",
+            "distance": 2.46
+        },
+        {
+            "name": "Rail Vihar CHS, Sector 31",
+            "type": "social_facility",
+            "distance": 2.47
+        },
+        {
+            "name": "Cafe Peter",
+            "type": "fast_food",
+            "distance": 2.47
+        },
+        {
+            "name": "Shell",
+            "type": "fuel",
+            "distance": 2.47
+        },
+        {
+            "name": "Snacks Centre",
+            "type": "fast_food",
+            "distance": 2.48
+        },
+        {
+            "name": "Gunjan Motor",
+            "type": "motorcycle_repair",
+            "distance": 2.49
+        },
+        {
+            "name": "Nandan Jwellers",
+            "type": "jewelry",
+            "distance": 2.49
+        },
+        {
+            "name": "HP",
+            "type": "fuel",
+            "distance": 2.49
+        },
+        {
+            "name": "Hanuman Traders",
+            "type": "convenience",
+            "distance": 2.5
+        },
+        {
+            "name": "Medical",
+            "type": "pharmacy",
+            "distance": 2.5
+        },
+        {
+            "name": "Bijli Nagar",
+            "type": "platform",
+            "distance": 2.52
+        },
+        {
+            "name": "Hotel Sahyadri Family Resto",
+            "type": "restaurant",
+            "distance": 2.53
+        },
+        {
+            "name": "National General Stores",
+            "type": "general",
+            "distance": 2.53
+        }
+    ],
+    "enrichedData": {
+        "employment_hubs": "Punawale, Pune, is near several key employment hubs, including the Hinjewadi IT Park, which is approximately 9 km away. The [Hinjewadi IT Park](https://www.tostemindia.com/blog/hinjewadi-pune-infotech-park/) houses many major IT companies and serves as a major employment center for the region.",
+        "road_connectivity": "Punawale has excellent road connectivity facilitated by the [Mumbai-Pune Expressway](https://timesofindia.indiatimes.com/city/pune/pune-gets-fifth-corridor-linking-city-to-mumbai-expressway/articleshow/67681514.cms), making it convenient for commuting to nearby cities. It is also connected to Pune via the NH-48 highway.",
+        "amenities": "Located approximately 6 km from the upcoming [Hinjewadi Phase II Metro Station](https://www.maharail.com/information.php?tp=130), Punawale offers easy access to public transport. Educational institutions like [Indira College](https://indiragroupofinstitutes.org/) and healthcare facilities like [Aditya Birla Hospital](https://www.adityabirlahospital.com/) are within a short driving distance. Shopping amenities include the [Xion Mall](https://www.xionmall.in/) located nearby.",
+        "economic_growth": "Pune's economy has seen significant growth due to the expansion of the IT sector and automobile industry. The city has been listed among the fastest-growing urban areas globally, with a high concentration of IT companies driving this growth. More insights can be found in the [Economic Times](https://economictimes.indiatimes.com/industry/services/property-/-cstruction/why-real-estate-in-pune-is-booming/articleshow/70088545.cms).",
+        "demand_supply": "The demand for residential real estate in Punawale is currently outpacing supply due to its proximity to IT hubs and affordability compared to neighboring areas. For detailed analysis, refer to [Housing.com](https://housing.com/news/pune-real-estate-price-trends/).",
+        "upcoming_infrastructure": "There are ongoing projects to improve Punawale's connectivity, including the proposed metro extension to Hinjewadi and other infrastructural enhancements. Further details are available in the [Pune Metropolitan Region Development Authority (PMRDA) updates](https://www.pmrda.gov.in/).",
+        "ongoing_projects": "Several new residential projects are underway in Punawale, such as 'Adiamville' which promises modern amenities and strategic location benefits. For more on these projects, visit [99acres.com](https://www.99acres.com/adiamville-punawale-pune-npxid-r95984)."
+    }
+}
