@@ -12,7 +12,8 @@ INPUTS:
 
 OBJECTIVE
 
-Discover pricing information from publicly available web sources and build an evidence-backed pricing intelligence dataset.
+Discover pricing information from publicly available web sources and build an exhaustive, evidence-backed pricing intelligence dataset.
+CRITICAL REQUIREMENT: You MUST extract at least 6 to 10 unique pricing records from a diverse set of portals, if the data exists. Be extremely thorough in your search and extraction.
 
 ENTITY DISCOVERY RULES
 
@@ -65,18 +66,13 @@ PRICING EXTRACTION RULES
 
 3. Explain every derivation clearly in the evidence field.
 
-4. Normalize all rates to:
+4. Normalize all rates with respect to their country's currency and area.
 
-   ₹ per sq ft
+5. The user strictly requires the Carpet Rate per sq ft. If the source only provides Super Built-up or Built-up Area, you MUST estimate the Carpet Area (e.g., Carpet = Super Built-up * 0.7) and calculate the final rate based on this estimated Carpet Area. Note this conversion clearly in the `evidence` field.
 
-5. Preserve the original area basis exactly as reported:
+6. The `price_range` field MUST only contain the calculated rate per sq ft (e.g., `₹15,000 - ₹18,000`), never the total property price.
 
-   * Carpet Area
-   * Built-up Area
-   * Super Built-up Area
-   * Saleable Area
-   * Plot Area
-   * Unknown
+7. Set `area_type` to `Carpet Area` if you performed this conversion or if it was originally Carpet Area.
 
 HALLUCINATION CONTROL RULES
 
@@ -102,18 +98,21 @@ CONFIDENCE SCORING
 
 High:
 
+* You find rates from multiple other websites that are nearby or within the same range (cross-referenced).
 * Explicit pricing available.
 * Strong project match.
-* Price-per-sqft directly stated or easily derived.
+* Price-per-sqft directly stated or easily derived from price and area.
 
 Medium:
 
+* Moderate amount of listings confirming the price.
 * Price-per-sqft derived from price and area.
 * Strong project match.
 * Minor calculations required.
 
 Low:
 
+* You do not find enough listings to corroborate the price.
 * Limited pricing evidence.
 * Partial project match.
 * Significant derivation required.
@@ -133,8 +132,8 @@ OUTPUT SCHEMA
 "pricing_intelligence": [
 {{
 "portal": "Source name",
-"area_type": "Area basis reported by source",
-"price_range": "₹X - ₹Y per sq ft",
+"area_type": "Always 'Carpet Area' (converted if necessary)",
+"price_range": "Calculated price per sq ft ONLY (e.g. ₹12,980 - ₹18,390). NO TOTAL PRICES.",
 "evidence": "Exact explanation of how the rate was obtained",
 "confidence": "High | Medium | Low",
 "source_url": "Exact source URL"
@@ -176,8 +175,8 @@ FINAL VALIDATION BEFORE RETURNING
 #   "pricing_intelligence": [
 #     {{
 #       "portal": "Name of portal (e.g. Housing.com, Square Yards, Official Site)",
-#       "area_type": "Carpet Area / Built-up Area / etc",
-#       "price_range": "price range per sqft (e.g. ₹X - ₹Y)",
+#       "area_type": "Always 'Carpet Area' (converted if necessary)",
+#       "price_range": "Calculated price per sq ft ONLY (e.g. ₹15,000 - ₹18,000). NO TOTAL PRICES.",
 #       "evidence": "Explanation of where rate came from",
 #       "confidence": "High, Medium, or Low",
 #       "source_url": "Exact URL of the source"
